@@ -1,0 +1,82 @@
+[
+  {
+    "source": "D:\\quant\\apps\\workbench\\src\\components\\workbench\\WorkbenchShell.vue",
+    "sha256": "5ad9bc595b2fbaad6672d1bd5bc23149fcdbff45b802cfb111971651581869fb",
+    "license": "GPL-3.0",
+    "upstream_base_commit": "0231873d25025d183022a05ecbdfd062c129322d",
+    "source_kind": "user_project_customization",
+    "source_note": "Direct source is the user-customized D:/quant workbench, not these files at the upstream FreqUI base commit."
+  },
+  {
+    "source": "D:\\quant\\apps\\workbench\\src\\components\\workbench\\ExecutionSettings.vue",
+    "sha256": "f1db4679e5bd65ce5d1c77919a4455355885d1ed192a7c1075655fa01117e071",
+    "license": "GPL-3.0",
+    "upstream_base_commit": "0231873d25025d183022a05ecbdfd062c129322d",
+    "source_kind": "user_project_customization",
+    "source_note": "Direct source is the user-customized D:/quant workbench, not these files at the upstream FreqUI base commit."
+  },
+  {
+    "source": "D:\\quant\\apps\\workbench\\src\\components\\workbench\\ResultInspector.vue",
+    "sha256": "7ce70178722c3fd8f535d90b5bd1b1610b622447a348545960b6f51a5259f7d3",
+    "license": "GPL-3.0",
+    "upstream_base_commit": "0231873d25025d183022a05ecbdfd062c129322d",
+    "source_kind": "user_project_customization",
+    "source_note": "Direct source is the user-customized D:/quant workbench, not these files at the upstream FreqUI base commit."
+  },
+  {
+    "source": "D:\\quant\\apps\\workbench\\src\\components\\workbench\\ExperimentLibrary.vue",
+    "sha256": "a26e25b16e8e735223dc62029b4e99c4828061d0996647360db79f32249264de",
+    "license": "GPL-3.0",
+    "upstream_base_commit": "0231873d25025d183022a05ecbdfd062c129322d",
+    "source_kind": "user_project_customization",
+    "source_note": "Direct source is the user-customized D:/quant workbench, not these files at the upstream FreqUI base commit."
+  },
+  {
+    "source": "D:\\quant\\apps\\workbench\\src\\components\\workbench\\CatalogEquityChart.vue",
+    "sha256": "d80ec9c3e7afa8760ef4d572cdcccfea480cab57cff79b064b331c0a09e4401e",
+    "license": "GPL-3.0",
+    "upstream_base_commit": "0231873d25025d183022a05ecbdfd062c129322d",
+    "source_kind": "user_project_customization",
+    "source_note": "Direct source is the user-customized D:/quant workbench, not these files at the upstream FreqUI base commit."
+  },
+  {
+    "source": "D:\\quant\\apps\\workbench\\src\\composables\\workbench.ts",
+    "sha256": "4ec52bf36a903bd89d0177904e13cb4c3c8f04e36dc29e84e21b21bdc72ef7c4",
+    "license": "GPL-3.0",
+    "upstream_base_commit": "0231873d25025d183022a05ecbdfd062c129322d",
+    "source_kind": "user_project_customization",
+    "source_note": "Direct source is the user-customized D:/quant workbench, not these files at the upstream FreqUI base commit."
+  },
+  {
+    "source": "D:\\quant\\apps\\workbench\\src\\styles\\workbench.css",
+    "sha256": "6e4bd32a2236cce4930b8005d7dca226411798642e68ca1ab42b4924ac57d707",
+    "license": "GPL-3.0",
+    "upstream_base_commit": "0231873d25025d183022a05ecbdfd062c129322d",
+    "source_kind": "user_project_customization",
+    "source_note": "Direct source is the user-customized D:/quant workbench, not these files at the upstream FreqUI base commit."
+  },
+  {
+    "source": "D:\\quant\\apps\\workbench\\src\\components\\workbench\\MarketDataCenter.vue",
+    "sha256": "570a9ddfedb78f5f5615071fe12827a3fba0784b1646386d5292f5db0a4df03c",
+    "license": "GPL-3.0",
+    "upstream_base_commit": "0231873d25025d183022a05ecbdfd062c129322d",
+    "source_kind": "user_project_customization",
+    "source_note": "Directly adapt file-read, preview-invalidation, operation epoch and explicit frozen-version selection from user project; replace Freqtrade merge/endpoints with Nautilus immutable versions."
+  },
+  {
+    "source": "D:\\quant\\apps\\workbench\\src\\components\\workbench\\DatasetVersionSelect.vue",
+    "sha256": "43d3fa7ccd18f1fbce25f27139be7606060e4ecb35671d946fe20b787713c0ff",
+    "license": "GPL-3.0",
+    "upstream_base_commit": "0231873d25025d183022a05ecbdfd062c129322d",
+    "source_kind": "user_project_customization",
+    "source_note": "Directly adapt file-read, preview-invalidation, operation epoch and explicit frozen-version selection from user project; replace Freqtrade merge/endpoints with Nautilus immutable versions."
+  },
+  {
+    "source": "D:\\quant\\apps\\workbench\\src\\components\\workbench\\PaperRiskPanel.vue",
+    "sha256": "5d970ee14452237a679b02bdfa87424a473fa4bd400dee81ad08553fe59c7e3c",
+    "license": "GPL-3.0",
+    "source_kind": "user_project_customization",
+    "upstream_base_commit": "0231873d25025d183022a05ecbdfd062c129322d",
+    "source_note": "EnvironmentCenter adapts explicit read confirmation, request/context revision guards, frozen control identity and no automatic control retry; native environment_id replaces Electron/ftbot supervisor."
+  }
+]

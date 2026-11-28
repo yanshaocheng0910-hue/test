@@ -1,0 +1,13 @@
+{
+  "profiles": {
+    "binance_spot_testnet": {
+      "enabled": false,
+      "dedicated_account_confirmed": false,
+      "account_ref": "USER-VERIFIED-UNIQUE-ACCOUNT",
+      "authorized_modes": ["testnet"],
+      "instrument_ids": ["BTCUSDT.BINANCE"],
+      "approved_instruments": [],
+      "limits": {"capital_cap": 1000, "max_order_notional": 100, "max_position_notional": 500, "max_drawdown_limit_pct": 10, "daily_loss_limit": 50}
+    }
+  }
+}

@@ -1,0 +1,12 @@
+import type {RunConfig,Run,FundingSource} from './types';
+export type EnvironmentMode='fast_backtest'|'event_replay'|'paper'|'testnet'|'small_live'|'live';
+export type EnvironmentConfig={name:string;mode:EnvironmentMode;run:RunConfig;event_dataset_id:string|null;playback_delay_ms:number;venue_profile_id:string|null;skip_validation:boolean};
+export type EnvironmentCapability={id:EnvironmentMode;label:string;execution:string;availability:'implemented'|'conditional'|'partial';notes:string|string[];verification?:string|string[]};
+export type EventSource={id:string;name:string;source_kind:string;source_status?:string;metadata?:Record<string,unknown>;cost_coverage?:unknown;is_fixture:boolean;validation_status:string;events_count:number;start:string;end:string;kinds:string[];product:string;limitations:string[];description?:string;sha256?:string;source_note?:string};
+export type VenueProfile={id:string;label:string;mode:EnvironmentMode;venue:string;product:string;notes:string|string[];configured:boolean;authorized:boolean;credentials_present:boolean;external_validation:string|boolean;profile?:Record<string,unknown>};
+export type EnvironmentCapabilities={modes:EnvironmentCapability[];event_sources:EventSource[];funding_sources?:FundingSource[];venue_profiles:VenueProfile[];engine?:unknown};
+export type PreflightCheck={id:string;label:string;status:'pass'|'warning'|'blocked';detail:string};
+export type Preflight={ready:boolean;checks:PreflightCheck[];warnings:string[];checked_at?:string;environment_id?:string;[key:string]:unknown};
+export type EnvironmentResult=Run&{execution_status?:unknown;fees_by_currency?:Record<string,number>;unsettled_orders?:unknown[];risk_decisions?:Record<string,unknown>[];cost_events?:Record<string,unknown>[];events?:Record<string,unknown>[];order_events?:Record<string,unknown>[];research_events?:Record<string,unknown>[];signals?:Record<string,unknown>[];costs?:Record<string,unknown>};
+export type EnvironmentRecord={id:string;name:string;mode:EnvironmentMode;status:string;config:EnvironmentConfig;created_at:string;started_at:string|null;finished_at:string|null;attempts:Record<string,unknown>[];result:EnvironmentResult|null;error:unknown;progress:Record<string,unknown>|null};
+export type EnvironmentComparison={comparable:boolean;issues:string[];environments:EnvironmentRecord[]};

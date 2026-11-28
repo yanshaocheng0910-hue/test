@@ -1,0 +1,15 @@
+{
+  "project": "NautilusTrader",
+  "source_url": "https://github.com/nautechsystems/nautilus_trader.git",
+  "selected_tag": "v1.231.0",
+  "selected_commit": "27a8e54e7ac3c57d6cbf8891f0283dfbaee97317",
+  "master_observed_commit": "da6b57aefdd62b44f675e434ffcfefca7f4025dd",
+  "master_observed_version": "2.0.0rc9",
+  "selection_reason": "Use the non-prerelease PyPI 1.231.0 wheel and matching examples; do not mix 2.x docs/API with 1.x.",
+  "license": "LGPL-3.0 (see nautilus_trader/LICENSE)",
+  "mode": "Official synthetic notebook retained; local Vue/FreqUI-derived workbench with native NautilusTrader spot SMA backtests; no live trading",
+  "old_project_untouched": "D:\\quant",
+  "workbench_url": "http://127.0.0.1:8790",
+  "frontend_source_manifest": "D:\\quant1\\apps\\web\\SOURCE_REUSE.json",
+  "data_status": "Local frozen copy; original provider unregistered and unverified"
+}

@@ -1,0 +1,5 @@
+export function number(value:unknown,digits=2):string{return typeof value==='number'&&Number.isFinite(value)?new Intl.NumberFormat('zh-CN',{minimumFractionDigits:digits,maximumFractionDigits:digits}).format(value):'—';}
+export function utc(value:unknown):string{if(typeof value!=='string'||!value)return '—';const date=new Date(value);return Number.isFinite(date.getTime())?date.toISOString().replace('T',' ').replace(/\.\d{3}Z$/,' UTC'):value;}
+export function statusLabel(value:string):string{return ({queued:'排队中',running:'运行中',completed:'已完成',failed:'失败',interrupted:'已中断',cancelled:'已取消'} as Record<string,string>)[value]||value||'未知';}
+export function errorText(value:unknown):string{if(typeof value==='string')return value;if(value&&typeof value==='object'&&'message' in value)return String(value.message);return value?JSON.stringify(value):'未提供错误详情';}
+export function downloadJson(run:unknown,id:string){const blob=new Blob([JSON.stringify(run,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=`nautilus-${id}.json`;a.click();setTimeout(()=>URL.revokeObjectURL(url),2000);}
