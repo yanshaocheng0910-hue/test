@@ -1,5 +1,7 @@
 # Nautilus 本机量化工作台
 
+仓库名称：`test`。基于 NautilusTrader 的本地量化工作台源码。
+
 > 仓库为源码归档，不包含本机样本、交易记录、凭证和视频。全新克隆的依赖与样本限制见 `REPOSITORY.md`；不要直接假设包含演示机数据。
 
 复用 `D:\quant` 工作台组件、布局与实验流程，把回测执行改接 NautilusTrader。
